@@ -40,4 +40,4 @@ This page is a listing of currently working screens in the LibreHQ project.  Unl
 
 ### Create Csv based wiki
 
-![](images/CreateWoloFrp,Csv2Wolo.png)
+![](images/CreateWikiFromCsv2Wiki.png)
